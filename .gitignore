@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+*.xlsx
+*.xls
+*.csv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+dist/
+build/
